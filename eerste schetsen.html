@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Fonts Overview</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+</head>
+<body class="bg-gray-100 min-h-screen p-10">
+  <nav class="p-4 bg-white shadow mb-6">
+    <a href="index.html" class="font-bold text-blue-600">&larr; Home</a>
+  </nav>
+  <nav class="p-4 bg-white shadow mb-6">
+    <a href="week1.html" class="font-bold text-blue-600">&larr; Terug</a>
+  </nav>
+<div class="max-w-4xl mx-auto">
+  <h1 class="text-center text-2xl font-bold mb-6">Mijn eerste schetsen</h1>
+
+  <div class="flex justify-center gap-4">
+    <!-- Image 1 -->
+    <div>
+      <input type="checkbox" id="img1" class="hidden peer" />
+      <label for="img1">
+        <img src="public/img/afbeeldingen_week_1/schets1.jpg"
+             class="h-56 w-56 object-cover cursor-pointer hover:scale-105 transition" />
+      </label>
+
+      <!-- Lightbox -->
+      <div class="fixed inset-0 bg-black/80 hidden peer-checked:flex items-center justify-center z-50">
+        <label for="img1" class="absolute top-6 right-6 text-white text-3xl cursor-pointer">&times;</label>
+        <img src="public/img/afbeeldingen_week_1/schets1.jpg" class="max-h-[90vh] max-w-[90vw] object-contain" />
+      </div>
+    </div>
+
+    <!-- Image 2 -->
+    <div>
+      <input type="checkbox" id="img2" class="hidden peer" />
+      <label for="img2">
+        <img src="public/img/afbeeldingen_week_1/schets2.jpg"
+             class="h-56 w-56 object-cover cursor-pointer hover:scale-105 transition" />
+      </label>
+
+      <div class="fixed inset-0 bg-black/80 hidden peer-checked:flex items-center justify-center z-50">
+        <label for="img2" class="absolute top-6 right-6 text-white text-3xl cursor-pointer">&times;</label>
+        <img src="public/img/afbeeldingen_week_1/schets2.jpg" class="max-h-[90vh] max-w-[90vw] object-contain" />
+      </div>
+    </div>
+
+    <!-- Image 3 -->
+    <div>
+      <input type="checkbox" id="img3" class="hidden peer" />
+      <label for="img3">
+        <img src="public/img/afbeeldingen_week_1/schets3.jpg"
+             class="h-56 w-56 object-cover cursor-pointer hover:scale-105 transition" />
+      </label>
+
+      <div class="fixed inset-0 bg-black/80 hidden peer-checked:flex items-center justify-center z-50">
+        <label for="img3" class="absolute top-6 right-6 text-white text-3xl cursor-pointer">&times;</label>
+        <img src="public/img/afbeeldingen_week_1/schets3.jpg" class="max-h-[90vh] max-w-[90vw] object-contain" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<p>Mijn vaste idee was dat hier de schermen enkele seconden op het Nederlandstalige scherm blijven staan en dan om de 30 seconden veranderen naar een andere taal: Nederlands, Frans, Duits, Engels. Dit is voor alles behalve het wagon scherm. Ook ging er een spraak optie zijn voor slechtziende of Blinde mensen en een omleiding voor de mindervaliden.</p>
+
+  <br>
+  <footer class="mt-10 border-t pt-4 text-center text-sm text-gray-600">
+    <a href="#" class="text-blue-600 underline">Extra Link</a>
+    <p class="mt-2">© 2024 Jade Kenis - 1GDM1</p>
+  </footer>
+</body>
+</html>

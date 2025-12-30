@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Fonts Overview</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+</head>
+<body class="bg-gray-100 min-h-screen p-10">
+  <nav class="p-4 bg-white shadow mb-6">
+    <a href="index.html" class="font-bold text-blue-600">&larr; Home</a>
+  </nav>
+  <nav class="p-4 bg-white shadow mb-6">
+    <a href="week1.html" class="font-bold text-blue-600">&larr; Terug</a>
+  </nav>
+  <div class="max-w-xl mx-auto">
+    <h1>
+      Mijn persona's
+    </h1>
+    <ul>
+      <li>Dagelijkse gebruikers
+        <details>
+          <summary>Info...</summary>
+            <p>Deze gebruikers gebruiken vaak het openbaar vervoer, ze willen dus snel kunnen zien waar ze moeten zijn. Alles moet dus efficiënt werken. Ook willen deze gebruikers graag altijd op de hoogte zijn van updates over vertragingen of platformwijzingen. Het beste is ook dat deze gebruikers een real-time schema kunnen zien van hun trein.</p>
+            <div class="cursor-pointer">
+              <img src="assets/images/IMG_1806.jpg" ...>
+            </div>
+            <br>
+        </details>
+      </li>
+      <li>Af en toe gebruikers
+        <details>
+          <summary>Info...</summary>
+            <p>Deze gebruikers nemen zelden het openbaar vervoer, deze mensen hebben dus liever alles stap voor stap uitgelegd of hebben vaak begeleiding nodig. Alles moet dus overduidelijk zijn.</p>
+            <div class="cursor-pointer">
+              <img src="assets/images/IMG_1806.jpg" ...>
+            </div>
+            <br>
+        </details>
+      </li>
+      <li>Toeristen, Internationale rijzigers en Anderstaligen
+        <details>
+          <summary>info...</summary>
+          <p>Deze gebruikers kennen vaak niet de gesproken taal in het station, voor hen is het dus belangrijk dat ze had ook begrijpen ook al is dit in een andere taal. Deze gebruikers vertrouwen heel vaak op iconen of andere visuele hulpmiddelen om op hun bestemming te geraken.</p>
+          <div class="cursor-pointer">
+            <img src="assets/images/IMG_1806.jpg" ...>
+          </div>
+          <br>
+        </details>
+      </li>
+      <li>Oudere personen
+        <details>info...
+          <summary>info...</summary>
+          <p>Deze gebruikers beginnen sommige zintuigen te verliezen, voor hun is het dus belangrijk dat er duidelijke visuals zijn, dat de tekst groot genoeg staat en duidelijk leesbaar is en dat ze voldoende tijd hebben om de tekst op hun gemakje te kunnen lezen.</p>
+          <div class="cursor-pointer">
+            <img src="assets/images/IMG_1806.jpg" ...>
+          </div>
+          <br>
+        </details>
+      </li>
+      <li>Mindervaliden
+        <ul ul>
+          <li>Slechtziende, blind en kleurenblind
+            <details>info...
+              <summary>info...</summary>
+              <p>Deze mensen zien vaak wazig of dragen een bril, andere van deze gebruikers zien zelfs bijna niks, daarom hebben deze mensen vaak audiobesturing of zeer hoge contrasten nodig.</p>
+              <div class="cursor-pointer">
+                <img src="assets/images/IMG_1806.jpg" ...>
+              </div>
+              <br>
+            </details>
+          </li>
+          <li>Slechthorend en doof
+            <details>info...
+              <summary>info...</summary>
+              <p>Deze mensen hoor vaak weinig tot bijna niks, daarom hebben deze gebruikers vaak duidelijke visuele of trilwaarschuwingen nodig als er iets aan de hand is.</p>
+              <div class="cursor-pointer">
+                <img src="assets/images/IMG_1806.jpg" ...>
+              </div>
+              <br>
+            </details>
+          </li>
+          <li>Mobiliteitsbeperkingen
+            <details>info...
+              <summary>info...</summary>
+              <p>Deze mensen kunnen vaak niet alles bewegen tot zelfs bijna niks bewegen, daarom is het voor deze mensen belangrijk dat ze met stembesturing alles kunnen doen en dat ze een alternatieve route krijgen voor de rolstoel.</p>
+              <div class="cursor-pointer">
+                <img src="assets/images/IMG_1806.jpg" ...>
+              </div>
+            </details>
+          </li>
+        </ul ul>
+      </li>
+    </ul>
+    <br>
+</body>
+<!-- LIGHTBOX -->
+<div id="lightbox" class="fixed inset-0 hidden bg-black bg-opacity-80 flex items-center justify-center p-4 z-50">
+  <img id="lightbox-img" src="" class="max-w-full max-h-full rounded shadow-lg">
+</div>
+
+<script>
+  // Lightbox openen
+  function openLightbox(src) {
+    document.getElementById("lightbox-img").src = src;
+    document.getElementById("lightbox").classList.remove("hidden");
+  }
+
+  // Klikken om te sluiten
+  document.getElementById("lightbox").addEventListener("click", function() {
+    this.classList.add("hidden");
+  });
+</script>
+
+<footer class="mt-10 border-t pt-4 text-center text-sm text-gray-600">
+    <a href="#" class="text-blue-600 underline">Extra Link</a>
+    <p class="mt-2">© 2024 Jade Kenis - 1GDM1</p>
+  </footer>
+</html>
